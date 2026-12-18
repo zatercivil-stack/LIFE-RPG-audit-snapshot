@@ -3,7 +3,6 @@
 This is a temporary, sanitized source snapshot prepared for an independent technical audit.
 
 - Source branch: `app/bootstrap`
-- Source commit: `20aa1aafbf787a96379afa00e21d3227de3da715`
 - Snapshot purpose: review architecture, application code, migrations, tests, game rules, and frontend behavior.
 - This repository is public and may be copied by third parties. Do not add credentials, personal data, production data, or deployment secrets.
 - This snapshot intentionally excludes the original repository's Git history, CI workflows, environment files, deployment configuration, and internal project-status notes. Its own commit history only records creation of this sanitized snapshot.
